@@ -1,5 +1,5 @@
 ### What Is This?
 This is a collection of software written for the Raspberry Pi on the Raspberry Pi to work with external hardware. It uses a mix of programming languages: Go, C++, Python, and Javascript via Node.js
 
-### Go Language Tools
+### Tools Written in Go
 Tools written in Go are in folders display and ht16k33. The HT16K33 is the chip behind the **Adafruit 0.54" Alphanumeric Featherwing Display** (https://www.adafruit.com/product/3130). I wrote this because the Go framework I'm using, Gobot (https://gobot.io/) doesn't have a driver for this particular chip. So I used that lack as an opportunity to dig into Go (https://golang.org/) on the Raspberry Pi as well as Gobot and the HT16K33 chip. When I came back up for air I had several files, written in Go, that used Gobot and would communicate with, and perform operations against, the HT16K33 and the alphanumeric displays. In its current state, ht16k33.go is not a Gobot-style driver that can be used within Gobot. Instead I use Gobot for its utility routines only. You should look at display.go for the example of how to use ht16k33.go
